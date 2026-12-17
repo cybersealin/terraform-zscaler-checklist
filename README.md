@@ -7,7 +7,7 @@ Learn about our managed Zscaler services: https://www.thecyberseal.com/services/
 ## Usage
 
     module "zscaler_checklist" {
-      source  = "cybersealin/zscaler-checklist/zscaler"
+      source  = "cybersealin/checklist/zscaler"
       version = "1.0.0"
     }
 
